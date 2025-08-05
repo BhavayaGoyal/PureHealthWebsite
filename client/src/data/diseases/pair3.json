@@ -1,0 +1,80 @@
+{
+    "hepatitis-b": {
+  "title": "Comprehensive Hepatitis B Care at Pure Health Clinic",
+  "slug": "hepatitis-b",
+  "hero": {
+    "title": "Expert Hepatitis B Care at Pure Health Clinic",
+    "subtitle": "Accurate Diagnosis, Long-Term Liver Protection, and Compassionate Guidance",
+    "body": "Hepatitis B is a serious but manageable condition with the right care. At Pure Health Clinic, we offer accurate testing, antiviral therapy, and ongoing monitoring to help protect your liver and quality of life. Whether newly diagnosed or managing chronic infection, we’re here with support that lasts a lifetime."
+  },
+  "sections": [
+    {
+      "heading": "Introduction",
+      "content": "Hepatitis B is a viral infection that primarily affects the liver. It spreads through blood, sexual contact, or from mother to child during childbirth. In many cases, it starts as an acute infection and can become chronic if not resolved. Chronic Hepatitis B can lead to liver fibrosis, cirrhosis, or even liver cancer. At Pure Health Clinic, we provide comprehensive, patient-centric care to manage the virus and prevent long-term complications."
+    },
+    {
+      "heading": "🔬 Diagnosis",
+      "content": "Timely diagnosis helps prevent liver damage and transmission. We offer: <br/><br/><ul><li>Hepatitis B surface antigen (HBsAg) and antibody (anti-HBs) testing.</li><li>HBV DNA test to measure viral load.</li><li>Liver function tests (ALT, AST, bilirubin levels).</li><li>Ultrasound and FibroScan for assessing liver fibrosis.</li><li>Hepatitis panel to differentiate from other viral hepatitis types.</li></ul><p>Our team ensures early detection and clear explanations every step of the way.</p>"
+    },
+    {
+      "heading": "💊 Treatment Options",
+      "content": "<p>Our approach to Hepatitis B focuses on viral suppression and liver protection:</p><ul><li>Antiviral medications like tenofovir or entecavir for chronic HBV.</li><li>Regular liver monitoring for early signs of cirrhosis or cancer.</li><li>Lifestyle counseling to avoid alcohol and liver-damaging substances.</li><li>Hepatitis A and Hepatitis B vaccinations for family members and close contacts.</li><li>Referral for transplant consideration in severe cases (if needed).</li></ul><p>We tailor each treatment plan to disease stage, age, and liver function.</p>"
+    },
+    {
+      "heading": "👩‍⚕️ Doctors Who Take Care",
+      "content": "<ul><li>Hepatologist: <b>Dr. Viren Malhotra</b></li><li>Gastroenterologist: <b>Dr. Sameer Malhotra</b></li><li>Infectious Disease Specialist:  <b>Dr. Vikram Malhotra</b></li><li>Nutritionist: <b>Dr. Ayaam Sheikh</b></li></ul><p>and our doctors multidisciplinary team ensures a 360° care approach—medical, dietary, emotional, and preventive.</p>"
+    },
+    {
+      "heading": "🏥 Care at Our Clinic",
+      "content": "<p>At Pure Health Clinic, we offer end-to-end Hepatitis B care:</p><ul><li>Same-day testing and detailed reporting.</li><li>Vaccination programs for family and workplace protection.</li><li>Monthly monitoring and medication adjustment.</li><li>Diet and lifestyle counseling to reduce liver strain.</li><li>Teleconsultation options for ongoing follow-up and convenience.</li><li>Education sessions to reduce stigma and promote awareness.</li></ul><p><b><i>We help you live well—with knowledge, care, and ongoing protection.</i></b></p>"
+    },
+    {
+      "heading": "Visual Highlights of Our Care",
+      "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/patient.png\" alt=\"Liver-health-diagnostics\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Liver health diagnostics</em></p></div><div style=\"text-align: center;\"><img src=\"/images/room.png\" alt=\"Consultation rooms\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Consultation rooms</em></p></div><div style=\"text-align: center;\"><img src=\"/images/hvaccination.png\" alt=\"Vaccination station\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Vaccination station</em></p></div></div>"
+    },
+    {
+      "heading": "🎥 Educational Video",
+      "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/0jrHRv2pJXQ' title='Understanding Hepatitis-B – Causes, Symptoms & Treatment' allowfullscreen></iframe></div>"
+    }
+  ]
+},
+"congenital-heart-disease": {
+  "title": "Specialized Congenital Heart Disease Care at Pure Health Clinic",
+  "slug": "congenital-heart-disease",
+  "hero": {
+    "title": "Lifelong Care for Congenital Heart Disease at Pure Health Clinic",
+    "subtitle": " Early Diagnosis, Advanced Cardiac Treatment, and Family-Centered Suppor",
+    "body": "Being born with a heart defect requires expert care—and at Pure Health Clinic, we deliver just that. Whether detected before birth, in infancy, or adulthood, our pediatric and adult cardiology teams offer personalized care across every life stage with precision, compassion, and continuity."
+  },
+  "sections": [
+    {
+      "heading": "Introduction",
+      "content": "Congenital Heart Disease (CHD) refers to structural defects in the heart present at birth. These may involve the heart walls, valves, or blood vessels, and range from simple conditions to complex, life-threatening malformations. CHD is the most common birth defect. At Pure Health Clinic, we’re equipped to diagnose early, manage effectively, and support lifelong cardiac health through integrated, specialized care."
+    },
+    {
+      "heading": "🔬 Diagnosis",
+      "content": "Accurate, early diagnosis allows for better outcomes. We provide: <br/><br/><ul><li>Fetal echocardiography during pregnancy.</li><liNewborn screening using pulse oximetry.</li><li>Echocardiograms and ECG to evaluate structure and rhythm.</li><li>Cardiac MRI and CT angiography for detailed anatomical imaging.</li><li>Diagnostic catheterization for complex cases or intervention planning.</li></ul><p>We ensure comprehensive assessment using safe, child- and adult-friendly technologies.</p>"
+    },
+    {
+      "heading": "💊 Treatment Options",
+      "content": "<p>Treatment varies by type and severity of the defect, and may include:</p><ul><li>Medications to manage symptoms (e.g., diuretics, beta-blockers).</li><li>Interventional procedures such as septal defect closures or valve repair via catheter.</li><li>Open-heart surgery for complex conditions like Tetralogy of Fallot or transposition of the great arteries.</li><li>Lifelong monitoring for activity limits, heart rhythm, or surgical outcomes.</li><li>Nutritional and developmental support for children with growth challenges.</li></ul><p>Our goal is to help each patient lead a full, active life, no matter the diagnosis..</p>"
+    },
+    {
+      "heading": "👩‍⚕️ Doctors Who Take Care",
+      "content": "<ul><li>Cardiologist: <b>Dr. Priya Sharma</b></li><li>Pediatrician: <b>Dr. Kunal Jain</b></li><li> Cardiac Imaging Expert: <b>Dr. Neelam Reddy</b></li><li> Rehabilitation Therapist: <b> Ms. Kavya Kapoor</b></li></ul><p>We build a coordinated team for seamless transition from childhood to adult heart care.</p>"
+    },
+    {
+      "heading": "🏥 Care at Our Clinic",
+      "content": "<p>At At Pure Health Clinic, congenital heart disease care includes:</p><ul><li>Neonatal and pediatric cardiac care units.</li><li>Long-term transition planning from pediatric to adult cardiac care.</li><li>Non-invasive cardiac imaging and sedation-free diagnostics.</li><li>Family counseling and support groups.</li><li>Cardiac rehab for post-surgery recovery and stamina-building.</li><li>Growth, nutrition, and developmental monitoring.</li></ul><p><b><i>Every heartbeat matters—from the very first to a lifetime of care.</i></b></p>"
+    },
+    {
+      "heading": "Visual Highlights of Our Care",
+      "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/2149353034.jpg\" alt=\"Fetal-echo-suite \" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Fetal echo suite </em></p></div><div style=\"text-align: center;\"><img src=\"/images/cardiac-room.jpg\" alt=\"Cardiac surgery room\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Cardiac surgery room</em></p></div><div style=\"text-align: center;\"><img src=\"/images/rehab.jpg\" alt=\"Vaccination station\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Recovery & rehab zone</em></p></div></div>"
+    },
+    {
+      "heading": "🎥 Educational Video",
+      "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/pNn7pICPAvU' title='Understanding Congenital Heart Disease – Causes, Symptoms & Treatment' allowfullscreen></iframe></div>"
+    }
+  ]
+}
+}

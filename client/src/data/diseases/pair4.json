@@ -1,0 +1,85 @@
+ {
+  "covid-19":{
+    "title": "Expert Covid 19 Care at Pure Health Clinic",
+    "slug": "covid-19",
+    "heroImage": "/images/tuberculosis-hero.jpg",
+    "hero": {
+      "title": "Trusted COVID-19 Management at Pure Health Clinic",
+      "subtitle": "Accurate Testing, Expert Monitoring, and Holistic Post-COVID Recovery",
+      "body": "COVID-19 has changed the world—but care, confidence, and recovery begin here. At Pure Health Clinic, we offer fast RT-PCR testing, symptom-specific treatment, and full recovery care, including long COVID support. Whether you're mildly ill, high-risk, or recovering, our team is ready to guide you with expert care and compassion."
+    },
+    "sections": [
+      {
+        "heading": "Introduction",
+        "content": "COVID-19 is a contagious respiratory disease caused by the SARS-CoV-2 virus. It spreads through respiratory droplets and can range from mild flu-like symptoms to severe respiratory distress. While vaccination has improved outcomes, breakthrough infections and long-term symptoms still affect many. Pure Health Clinic offers a complete COVID-19 care path—from detection and active treatment to post-recovery rehabilitation and mental health support."
+      },
+      {
+        "heading": "🔬 Diagnosis",
+        "content": "Timely and precise diagnosis is key to isolation, treatment, and protection. At Pure Health Clinic, we offer:  <br/> <br/> <ul> <li>RT-PCR and rapid antigen tests for detections.</li> <li>COVID-19 antibody testing (IgG, IgM) for past exposure or immunity checks.</li> <li> Chest X-rays or CT scans to evaluate lung involvement in moderate to severe cases.</li> <li>Pulse oximetry and respiratory rate monitoring for at-home or clinic-based care.</li> <li> Differential diagnosis to rule out other infections with similar symptoms.</li> </ul><p> Our lab and staff ensure results are delivered quickly—often the same day—with guidance on what to do next.</p>"
+      },
+      {
+        "heading": "💊 Treatment Options",
+        "content": "<p>Treatment depends on the severity of the case and risk profile. We provide: </p><ul><li>Symptomatic relief for mild cases (paracetamol, cough suppressants, hydration support).</li><li>Antiviral therapy (e.g., favipiravir, remdesivir) for moderate to high-risk patients.</li><li>Oxygen therapy and steroids for lung inflammation.</li> <li>Home isolation kits with pulse oximeters and telemonitoring. </li> <li> Hospitalization coordination for severe cases </li> <li>Post-COVID clinics for fatigue, breathlessness, mental fog, or anxiety</li> </ul> <p>Each treatment plan is created with care, safety, and comfort in mind. <p>"
+      },
+      {
+        "heading": " 👩‍⚕️ Doctors Who Take Care",
+        "content": "<ul><li>General Physician: <b> Dr. Harjot Sindhu</b> </li> <li>Pulmonologist: <b> Dr. Ravi Kapoor </b> </li><li>Infectious Disease Specialist: <b> Dr. Rukhsar Ansari </b> </li><li>Pyschologist <b> Dr. Chitra Balakrishnan</b> </li></ul> <p> and our doctors multidisciplinary team works together to ensure safe recovery, reduce complications, and help patients return to their normal lives.</p>"
+      },
+      {
+        "heading": "🏥 Care at Our Clinic",
+        "content": "<ul> COVID-19 care at Pure Health Clinic includes: </br> </br> <li>On-site rapid testing with digital report delivery. </li><li>Dedicated COVID-safe zones with air filtration and sanitization.</li> <li>Isolation guidance and recovery protocols based on ICMR/WHO standards.</li> <li>Post-COVID recovery programs: lung rehab, nutritional therapy, and fatigue management.</li><li>Mental health counseling for post-infection anxiety, grief, or PTSD. </li> <li>Vaccination drives and booster dose awareness sessions</li> </ul> <p> <b> <iFrom testing to total recovery—we’re your partners in pandemic and post-pandemic care.</b> </i> </p> "
+      },
+       {
+        "heading": "Visual Highlights of Our Care",
+        "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/covid19-booth.jpg\" alt=\"Testing\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Testing booth </em></p></div><div style=\"text-align: center;\"><img src=\"/images/covid-vaccine.png\" alt=\"Vaccination\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Vaccination drives</em></p></div><div style=\"text-align: center;\"><img src=\"/images/ward.png\" alt=\"Coordinator\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>COVID-safe ward</em></p></div></div>"
+
+      
+      },
+     {
+  "heading": "🎥 Educational Video",
+  "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/7z0kzYpuqhw' title='Understanding COVID-19 – Symptoms, Risks, and Care' allowfullscreen></iframe></div>"
+}
+    ]
+  },
+  "dengue": {
+    "title": "Comprehensive Dengue at Pure Health Clinic",
+    "slug": "dengue",
+    "hero": {
+      "title": "Trusted Dengue Fever Care at Pure Health Clinic",
+      "subtitle": "Early Detection, Symptom Relief, and Monitoring That Saves Lives",
+      "body": "Dengue fever can escalate quickly if not properly managed. At Pure Health Clinic, we offer rapid diagnosis, hydration therapy, and continuous monitoring to prevent complications like low platelets or dengue shock syndrome. With expert physicians and advanced care protocols, we help patients recover safely and comfortably."
+    },
+    "sections": [
+      {
+        "heading": "Introduction",
+        "content": "Dengue is a mosquito-borne viral infection caused by the dengue virus, transmitted primarily by the Aedes aegypti mosquito. It causes high fever, severe headaches, joint pain, and skin rashes. In some cases, it leads to dengue hemorrhagic fever or dengue shock syndrome—potentially fatal without close medical attention. At Pure Health Clinic, our goal is to diagnose early, manage symptoms effectively, and monitor every patient closely until full recovery."
+      },
+      {
+        "heading": "🔬 Diagnosis",
+        "content": "Timely and accurate diagnosis is key to managing dengue safely. We provide:  <br/> <br/> <ul> <li>NS1 Antigen Test for early-stage dengue detection.</li> <li>Dengue IgM and IgG antibody tests for immune response tracking.</li> <li> Complete blood counts (CBC) to monitor platelet and white blood cell levels.</li> <li>Liver function tests to assess any hepatic involvement.</li> <li> Regular vital monitoring for signs of dehydration or complications.</li> </ul><p>We ensure daily follow-ups for high-risk patients to avoid sudden deterioration.</p>"
+      },
+      {
+      "heading": "💊 Treatment Options",
+      "content": "<p>There’s no antiviral treatment for dengue, but supportive care is lifesaving. Our approach includes:</p><ul><li>Fever management using paracetamol (avoiding NSAIDs).</li><li>IV fluid therapy to maintain hydration and prevent shock.</li><li>Close platelet count monitoring and hospital admission if levels drop.</li><li>Nutritional support with easily digestible, immunity-boosting foods.</li><li>Rest and gradual reintroduction of activities during recovery.</li></ul><p>We educate families about red flag signs like bleeding, severe abdominal pain, or confusion for timely action.</p>"
+    },
+    {
+        "heading": " 👩‍⚕️ Doctors Who Take Care",
+        "content": "<ul><li>General Physician: <b>Dr. Harjot Sindhu </b> </li> <li>Pediatrician: <b> Dr. Kunal Jain </b> </li><li>Internal Medicine Specialist:  <b> Dr. Aakash Mathur </b> </li> <li>Nutritionist: <b> Dr. Ayaan Sheikh </b> </li></ul> <p> and our doctors multidisciplinary team cworks in sync to detect complications early and support recovery at every stage.</p>"
+      },
+      {
+        "heading": "🏥 Care at Our Clinic",
+        "content": "<p>At Pure Health Clinic, dengue care includes:</p><ul><li>Walk-in fever testing panels during monsoon and outbreak season. </li><li>Same-day dengue test results for immediate treatment decisions.</li> <li>Dedicated observation beds for monitoring platelet and fluid levels.</li> <li>Support groups and counseling for patients and caregivers.</li><li>Separate infection-control areas to prevent mosquito exposure inside the clinic. </li> <li>Post-recovery counseling to restore strength and prevent relapse </li></ul> <p> <b> <i>When it comes to dengue, early care saves lives—and that’s our promise to you.</b> </i> </p> "
+      },
+       {
+        "heading": "Visual Highlights of Our Care",
+        "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/child-friendly.png\" alt=\"Neuro‑Imaging\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Child-friendly zone</em></p></div><div style=\"text-align: center;\"><img src=\"/images/dengue-ward.jpg\" alt=\"dengue-ward\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Dedicated Dengue Wards</em></p></div><div style=\"text-align: center;\"><img src=\"/images/platelets.jpg\" alt=\"Platelet Count \" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Platelet Count </em></p></div></div>"
+
+      
+      },
+     {
+  "heading": "🎥 Educational Video",
+  "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/1K3zLLhSknI' title='Understanding Dengue – The Flu' allowfullscreen></iframe></div>"
+}
+    ]
+  }
+}

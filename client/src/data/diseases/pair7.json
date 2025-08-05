@@ -1,0 +1,82 @@
+ {
+  "upper-respiratory-infections":{
+    "title": "Effective Care for Upper Respiratory Infections at Pure Health Clinic",
+    "slug": "upper-respiratory-infections",
+    "hero": {
+      "title": "Relief-Focused URI Treatment at Pure Health Clinic",
+      "subtitle": "Quick Diagnosis, Symptom Control, and Comfortable Recovery",
+      "body": "Cough, sore throat, stuffy nose? Upper respiratory infections are common—but that doesn’t mean you have to suffer. At Pure Health Clinic, we provide fast diagnosis and evidence-based care for viral and bacterial URIs. Whether it's the flu, cold, or sinusitis, our goal is to help you feel better—fast."
+    },
+    "sections": [
+      {
+        "heading": "Introduction",
+        "content": "Upper Respiratory Tract Infections (URIs) are among the most frequent reasons for doctor visits. These include the common cold, pharyngitis, laryngitis, sinusitis, and rhinitis, most of which are caused by viruses. Symptoms may include sore throat, congestion, cough, sneezing, headache, and mild fever. At Pure Health Clinic, we focus on accurate diagnosis, symptomatic relief, and preventing complications."
+      },
+      {
+        "heading": "🔬 Diagnosis & Evaluation",
+        "content": "Quick and clear diagnosis helps us manage URIs efficiently:<br/> <br/> <ul> <li>Physical exam of the throat, sinuses, ears, and chest.</li> <li>Rapid strep test or throat swab to rule out bacterial pharyngitis.</li> <li> Nasal swabs to detect influenza or other viruses.</li> <li>Sinus percussion or imaging in persistent cases.</li> <li> Oxygen saturation monitoring if breathing is affected.</ul><p>We also educate patients on red flags that may signal a more serious infection.</p>"
+      },
+      {
+        "heading": "💊 Treatment Options",
+        "content": "<p>Most URIs are self-limiting, but we help ease your symptoms with:</p><ul><li>Antipyretics and pain relievers like paracetamol or ibuprofen.</li><li>Nasal decongestants, antihistamines, or steam inhalation.</li><li>Throat lozenges and warm saline gargles for sore throat.</li> <li>Antibiotics (only if bacterial infection is confirmed).</li> <li>Rest, hydration, and diet guidance to support immunity.</li> <li>Nebulization therapy in patients with significant cough or wheezing.</li></ul> <p>We emphasize avoiding unnecessary antibiotics and support natural recovery.<p>"
+      },
+      {
+        "heading": " 👩‍⚕️ Doctors Who Take Care",
+        "content": "<ul><li>General Physician: <b>Dr. Harjot Sindhu</b> </li> <li>ENT Specialist:<b> Dr. Shruti Nambiar </b> </li><li>Pediatrician: <b>Dr. Kunal Jain</b> </li><li>Allergist:  <b>Dr. Meenakshi Rathi</b> </li><li>Respiratory Therapist: <b>Dr. Neha Kumari</b> </li></ul> <p>Our team ensures both children and adults get timely, comforting relief from URI symptoms.</p>"
+      },
+      {
+        "heading": "🏥 Care at Our Clinic",
+        "content": "<ul>At Pure Health Clinic, URI management includes:</br><li>Walk-in appointments for fever, cold, and sore throat.</li><li>On-site throat cultures, rapid flu testing, and pulse oximetry.</li> <li>Nebulization zone for quick cough relief.</li> <li>Separate waiting area for patients with respiratory infections.</li><li>Advice on home care, hygiene, and preventing spread to family members. </li> <li>Teleconsultation options for non-critical cases.</li></ul> <p> <b> <i>We make breathing easier with safe, respectful, and responsive care.</b> </i> </p> "
+      },
+       {
+        "heading": "Visual Highlights of Our Care",
+        "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/throat.jpg\" alt=\"Suite\" style=\"width: 260px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Throat Swab Station</em></p></div><div style=\"text-align: center;\"><img src=\"/images/room1.png\" alt=\"Counseling\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Steam & Nebulizer Room </em></p></div><div style=\"text-align: center;\"><img src=\"/images/consultation.png\" alt=\"Coordinator\" style=\"width: 280px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Pediatric URI Room</em></p></div></div>"
+
+      
+      },
+     {
+  "heading": "🎥 Educational Video",
+  "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/GoRhRJXp0j8?si=1cLeYUv8tBMJyCSR' title='Understanding URI' allowfullscreen></iframe></div>"
+}
+    ]
+  },
+  "conjunctivitis": {
+    "title": "Expert Conjunctivitis Care at Pure Health Clinic",
+    "slug": "conjunctivitis",
+    "hero": {
+      "title": "Fast, Gentle Conjunctivitis Relief at Pure Health Clinic",
+      "subtitle": "Accurate Diagnosis, Soothing Treatment, and Infection Control",
+      "body": "Red, itchy, or watery eyes? It could be conjunctivitis. At Pure Health Clinic, we provide prompt, compassionate care for viral, bacterial, or allergic conjunctivitis. With proper diagnosis and tailored treatment, we help you or your child recover quickly—while preventing the spread to others."
+    },
+    "sections": [
+      {
+        "heading": "Introduction",
+        "content": "Conjunctivitis, commonly known as pink eye, is an inflammation of the conjunctiva—the clear tissue that covers the white part of the eye. It can be caused by viruses, bacteria, allergens, or irritants like smoke or chemicals. Symptoms include redness, itchiness, tearing, discharge, and sensitivity to light. While usually mild, it can spread quickly in schools, offices, or crowded environments. At Pure Health Clinic, we offer clear answers and clean care."
+      },
+      {
+        "heading": "🔬 Diagnosis",
+        "content": "We begin with a gentle eye exam to determine the type of conjunctivitis:<br/> <br/> <ul> <li>Visual inspection of the eyes for redness, swelling, or crusting.</li> <li>Discharge type analysis (watery for viral, thick/pus-like for bacterial).</li> <li>Slit-lamp examination for detailed cornea and conjunctiva assessment.</li> <li>Allergy history review for seasonal or environmental causes.</li> <li>Eye swab (if needed) for lab confirmation.</li> </ul><p>Accurate identification helps guide correct treatment and prevent unnecessary antibiotic use.</p>"
+      },
+      {
+      "heading": "💊 Treatment Options",
+      "content": "<p>Treatment depends on the type and severity:</p><ul><li>Bacterial conjunctivitis: Antibiotic eye drops or ointments.</li><li>Viral conjunctivitis: Supportive care (cold compresses, lubricating drops).</li><li>Allergic conjunctivitis: Antihistamine drops and avoidance of allergens.</li><li>Irritant-based: Eye washing and protective care.</li><li>Hygiene counseling: Avoid touching/rubbing eyes, change pillowcases, no lens use during infection.</li></ul><p>Most cases resolve in 5–7 days with proper care.</p>"
+    },
+    {
+        "heading": " 👩‍⚕️ Doctors Who Take Care",
+        "content": "<ul><li>Ophthalmologist: <b>Dr. Arjun Mehta</b> </li> <li>Pediatrician: <b> Dr. Kunal Jain </b> </li><li>IGeneral Physician: <b>Dr. Harjot Sindhu </b> </li> </ul> <p> These specialists ensure rapid relief while protecting your vision and those around you.</p>"
+      },
+      {
+        "heading": "🏥 Care at Our Clinic",
+        "content": "<p>At Pure Health Clinic, our conjunctivitis services include:</p><ul><li>Same-day consultations and prescriptions </li><li>Separate waiting area for contagious eye conditions.</li> <li>On-site pharmacy with sterile eye medications.</li> <li>Follow-up visits to ensure healing and prevent recurrence.</li><li>School/work note for patients needing time off. </li> <li>Protective eyewear and hygiene education.</li></ul> <p> <b> <i>We treat your eyes gently—and your time with respect.</b> </i> </p> "
+      },
+        {
+        "heading": "Visual Highlights of Our Care",
+        "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/Pediatric.png\" alt=\"Pediatric for children\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Pediatric Eye Station </em></p></div><div style=\"text-align: center;\"><img src=\"/images/eye-drop.png\" alt=\"Ophthalmic Care\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Ophthalmic Care</em></p></div><div style=\"text-align: center;\"><img src=\"/images/eye1.png\" alt=\">Eye Examination Room\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Eye Examination Room </em></p></div></div>"
+      },
+     {
+  "heading": "🎥 Educational Video",
+  "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/NydOtSNxrXU?si=0axVZnjuzFIy_EAy' title='Understanding Conjunctivitis' allowfullscreen></iframe></div>"
+}
+    ]
+  }
+}

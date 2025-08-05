@@ -1,0 +1,85 @@
+ {
+  "influenza":{
+    "title": "Expert TB Care at Pure Health Clinic",
+    "slug": "tuberculosis",
+    "heroImage": "/images/tuberculosis-hero.jpg",
+    "hero": {
+      "title": "Trusted Influenza Care at Pure Health Clinic",
+      "subtitle": "Fast Diagnosis, Relief-Focused Treatment, and Compassionate Support",
+      "body": "Influenza can hit suddenly and hard—but at Pure Health Clinic, our expert team is ready to help you recover quickly and fully. From rapid flu testing to personalized treatment plans, we offer everything you need to manage the flu safely and comfortably."
+    },
+    "sections": [
+      {
+        "heading": "Introduction",
+        "content": "Influenza, commonly known as the flu, is a contagious respiratory illness caused by influenza viruses. It affects the nose, throat, and sometimes the lungs, and spreads through coughs, sneezes, or contact with contaminated surfaces. While often mild, flu can lead to serious complications, especially in young children, older adults, and those with chronic illnesses. At Pure Health Clinic, we take influenza seriously—providing care that focuses on quick relief, prevention of complications, and your long-term health."
+      },
+      {
+        "heading": "🔬 Diagnosis",
+        "content": "Early detection makes all the difference. At Pure Health Clinic, we offer:  <br/> <br/> <ul> <li>Rapid Influenza Diagnostic Tests (RIDTs) to confirm flu within minutes.</li> <li> Throat and nasal swabs for more accurate lab testing.</li> <li> Physical assessment of symptoms like fever, body aches, fatigue, cough, sore throat, and chills.</li> <li>Chest X-rays to detect lung involvement.</li> <li> Differential diagnosis to rule out other viral or bacterial infections.</li> </ul><p> Our team ensures you get a quick, precise diagnosis so treatment can begin without delay.</p>"
+      },
+      {
+        "heading": "💊 Treatment Options",
+        "content": "<p>Influenza treatment at Pure Health Clinic is designed to reduce symptoms and prevent complications: </p><ul><li>Antiviral medications (like oseltamivir) prescribed within 48 hours of symptom onset.</li><li>Symptomatic relief including fever reducers, cough suppressants, and hydration therapy.</li><li>Rest and nutrition guidance to help your body fight the infection.</li> <li>Preventive care for high-risk individuals exposed to the virus. </li></ul> <p>If you’re at risk of severe flu, we act fast to keep you out of the hospital and on the road to recovery. <p>"
+      },
+      {
+        "heading": " 👩‍⚕️ Doctors Who Take Care",
+        "content": "<ul><li>Pediatrician: <b> Dr. Kunal Jain </b> </li> <li>General Physician: <b> Dr. Harjot Sindhu </b> </li><li>Respiratory Therapists: <b> Dr. Neha Kumari </b> </li></ul> <p> and our doctors multidisciplinary team collaborates to ensures flu is managed quickly and safely for all age groups.</p>"
+      },
+      {
+        "heading": "🏥 Care at Our Clinic",
+        "content": "<ul> At Pure Health Clinic, we offer a patient-first approach for flu care: </br> </br> <li>Walk-in flu testing and treatment with minimal wait times. </li><li>Vaccination drives for annual flu shots to prevent infection.</li> <li>Separate waiting areas during peak flu season to reduce cross-infection.</li> <li>Telemedicine appointments for flu care from home.</li><li>Personalized advice on prevention, post-flu fatigue, and when to return to work/school. </li> </ul> <p> <b> <i>Whether it’s relief from symptoms or preventive care, we’ve got you covered every step of the way.</b> </i> </p> "
+      },
+       {
+        "heading": "Visual Highlights of Our Care",
+        "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/testing.png\" alt=\"Testing\" style=\"width: 250px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Walk-in flu testing </em></p></div><div style=\"text-align: center;\"><img src=\"/images/vaccine.png\" alt=\"Vaccination\" style=\"width: 250px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Vaccination drives</em></p></div><div style=\"text-align: center;\"><img src=\"/images/waiting.png\" alt=\"Coordinator\" style=\"width: 250px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Separate waiting areas</em></p></div></div>"
+
+      
+      },
+     {
+  "heading": "🎥 Educational Video",
+  "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/mn710cT4xxs' title='Understanding Influenza – The Flu' allowfullscreen></iframe></div>"
+}
+    ]
+  },
+  "brain-tumor": {
+    "title": "Comprehensive Brain Tumor Care at Pure Health Clinic",
+    "slug": "brain-tumor",
+    "hero": {
+      "title": "Expert Brain Tumor Care at Pure Health Clinic",
+      "subtitle": "Advanced Diagnosis, Multidisciplinary Treatment, Compassionate Support",
+      "body": "A brain‑tumor diagnosis can feel overwhelming—but at Pure Health Clinic, our dedicated neurology and oncology teams guide you every step of the way. From high‑resolution neuro‑imaging to individualized surgical and rehab plans, we deliver precise care focused on restoring health and quality of life."
+    },
+    "sections": [
+      {
+        "heading": "Introduction",
+        "content": "A brain tumor is an abnormal growth of cells in or around the brain that can be benign (non‑cancerous) or malignant (cancerous). Symptoms vary by size and location, affecting functions such as movement, speech, or vision. Early detection and a coordinated treatment approach greatly improve outcomes. At Pure Health Clinic, we combine cutting‑edge technology with holistic support for patients and families."
+      },
+      {
+        "heading": "🔬 Diagnosis",
+        "content": "Accurate diagnosis is the foundation of effective care. At Pure Health Clinic, we provide:  <br/> <br/> <ul> <li>High‑resolution MRI and CT scans to pinpoint tumor size, type, and location.</li> <li> Functional MRI (fMRI) and PET scans for surgical mapping.</li> <li> Biopsy—stereotactic or open—to confirm tumor pathology.</li> <li>Neurological exams to assess cognition, reflexes, and motor skills.</li> <li> Spinal fluid and blood tests when indicated..</li> </ul><p>Our fast, integrated diagnostics allow us to create a tailored treatment plan without delay.</p>"
+      },
+      {
+      "heading": "💊 Treatment Options",
+      "content": "<p>Treatment plans at Pure Health Clinic are individualized and may include:</p><ul><li>Microsurgical removal for accessible tumors.</li><li>Stereotactic radiosurgery (Gamma Knife®) for precise, minimally invasive targeting.</li><li>External‑beam radiation or proton therapy for residual or inoperable tumors.</li><li>Chemotherapy and targeted biologic agents for malignant growths.</li><li>Rehabilitation therapy—physical, occupational, and speech—to regain lost function.</li></ul><p>We continually monitor progress and adjust therapy for optimal outcomes and quality of life.</p>"
+    },
+    {
+        "heading": " 👩‍⚕️ Doctors Who Take Care",
+        "content": "<ul><li>Neurosurgeon: <b> Dr. Maria D'Souza </b> </li> <li>Neurologist: <b> Dr. Mahima Bansal </b> </li><li>Oncologist: <b> Dr. Sneha Verma </b> </li> <li>Hepatologist: <b> Dr. Viren Malhotra </b> </li></ul> <p> and our doctors multidisciplinary team collaborates closely to ensure seamless, comprehensive care—before, during, and after treatment.</p>"
+      },
+      {
+        "heading": "🏥 Care at Our Clinic",
+        "content": "<p>At Pure Health Clinic, brain‑tumor care includes: </p><ul><li>State‑of‑the‑art neuro‑imaging and intra‑operative navigation suites. </li><li>Dedicated neuro‑ICU for post‑surgical monitoring.</li> <li>On‑site physiotherapy and occupational therapy for early rehab.</li> <li>Support groups and counseling for patients and caregivers.</li><li>Second‑opinion and tele‑consult services to widen access to expertise. </li> </ul> <p> <b> <i>Your recovery journey is our priority—from diagnosis to long‑term follow‑up.</b> </i> </p> "
+      },
+       {
+        "heading": "Visual Highlights of Our Care",
+        "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/neuroimaging.png\" alt=\"Neuro‑Imaging\" style=\"width: 250px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Neurosurgery recovery ward</em></p></div><div style=\"text-align: center;\"><img src=\"/images/rehab.png\" alt=\"Rehab\" style=\"width: 250px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Post-surgery brain tumor recovery</em></p></div><div style=\"text-align: center;\"><img src=\"/images/counseling.png\" alt=\"Fami;y Counseling\" style=\"width: 250px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Teleconsultation with neurologist</em></p></div></div>"
+
+      
+      },
+     {
+  "heading": "🎥 Educational Video",
+  "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/RQsUeoVHJl4' title='Understanding Influenza – The Flu' allowfullscreen></iframe></div>"
+}
+    ]
+  }
+}

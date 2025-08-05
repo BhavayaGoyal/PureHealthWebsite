@@ -1,0 +1,83 @@
+{
+  "tuberculosis":{
+  "title": "Expert TB Care at Pure Health Clinic",
+  "slug": "tuberculosis",
+  "heroImage": "/images/tuberculosis-hero.jpg",
+  "hero": {
+    "title": "Expert Tuberculosis Care at Pure Health Clinic",
+    "subtitle": "Compassionate, Comprehensive Treatment for Tuberculosis",
+    "body": "At Pure Health Clinic, we understand the challenges of Tuberculosis and are dedicated to guiding you through diagnosis, treatment, and recovery with personalized care. Our expert doctors, modern diagnostics, and supportive environment ensure you’re not alone in your journey."
+  },
+  "sections": [
+    {
+      "heading": "Introduction",
+      "content": "Tuberculosis (TB) is a serious infectious disease primarily affecting the lungs but can also impact the brain, kidneys, spine, and other organs. Caused by Mycobacterium tuberculosis, it spreads through the air when an infected person coughs, sneezes, or talks. While TB is curable, early detection and proper treatment are critical. At Pure Health Clinic, we’re committed to offering you timely and precise care to stop TB in its tracks and restore your health."
+    },
+    {
+      "heading": "🔬 Diagnosis",
+      "content": "Accurate diagnosis is the first step toward effective TB management. At Pure Health Clinic, we offer:  <br/> <br/> <ul> <li> Physical examinations to assess symptoms like chronic cough, weight loss, fever, and night sweats.</li> <li> Tuberculin skin test (Mantoux test).</li> <li> Blood tests (such as Interferon-Gamma Release Assays or IGRA).</li> <li>Chest X-rays to detect lung involvement.</li> <li> Sputum tests and molecular testing to identify TB bacteria and detect drug resistance.</li> </ul><p> Our lab is equipped with the latest diagnostic tools, ensuring results that are fast, reliable, and actionable. </p>"
+    },
+    {
+      "heading": "💊 Treatment Options",
+      "content": "<p>Treating TB requires a structured approach. At Pure Health Clinic, we follow globally approved treatment protocols: </p><ul><li>First-line anti-TB drugs such as isoniazid, rifampicin, ethambutol, and pyrazinamide for 6 months or more.</li><li>Drug-resistant TB management with second-line medications and longer treatment durations.</li><li>Monitoring and support to ensure medication adherence and avoid complications </li> <li>Nutritional counseling, rest advice, and immune-boosting strategies for a full recovery </li></ul> <p>We work closely with patients and their families to tailor treatment plans and minimize side effects. <p>"
+    },
+    {
+      "heading": "👩‍⚕️ Doctors Who Take Care",
+      "content": "<ul><li>Pulmonologist: <b> Dr. Ravi Kapoor </b> </li><li>Nutritionist: <b> Dr. Ayaan Sheikh </b> </li> <li>General Physician: <b> Dr. Harjot Sindhu </b> </li><li>Counselor: <b> Dr. Chitra Balakrishnan</b> </li></ul> <p> and our doctors multidisciplinary team collaborates to ensure you receive continuous, well-rounded care throughout your recovery journey.</p>"
+    },
+    {
+      "heading": "🏥 Care at Our Clinic",
+      "content": "<ul><li>Private consultation rooms for confidential, stigma-free discussions. </li><li>Advanced diagnostic lab for quick TB detection and follow-up monitoring.</li> <li>Dedicated care coordinators to assist you through appointments, tests, and medication schedules </li> <li>Patient education on TB prevention and treatment.</li><li> Teleconsultation options for continued support from home. </li> </ul> <p> <b> <i>We’re not just treating TB—we’re supporting you every step of the way.</b> </i> </p> "
+    },
+    {
+      "heading": "Visual Highlights of Our Care",
+      "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/consultation.png\" alt=\"Consultation\" style=\"width: 250px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Private consultation rooms </em></p></div><div style=\"text-align: center;\"><img src=\"/images/diagnostics.png\" alt=\"Diagnostics\" style=\"width: 250px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Advanced diagnostic lab</em></p></div><div style=\"text-align: center;\"><img src=\"/images/coordinators.png\" alt=\"Coordinator\" style=\"width: 250px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Dedicated care coordinators</em></p></div></div>"
+    },
+    {
+      "heading": "🎥 Educational Video",
+      "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/6P6zBHpWiGA' title='Tuberculosis Explained' allowfullscreen></iframe></div>"
+    }
+  ]
+},
+"breast-cancer": {
+    "title": "Comprehensive Breast Cancer Care at Pure Health Clinic",
+    "slug": "breast-cancer",
+    "hero": {
+      "title": "Compassionate Breast Cancer Care at Pure Health Clinic",
+      "subtitle": "Early Detection, Personalized Treatment, Lifelong Support",
+      "body": "Breast cancer can be life-altering—but at Pure Health Clinic, we’re here to guide you with expert diagnosis, tailored treatment plans, and holistic support. From screening to survivorship, our dedicated team is with you every step of the way."
+    },
+    "sections": [
+      {
+        "heading": "Introduction",
+        "content": "Breast cancer is a malignant tumor that forms in the cells of the breast. It is one of the most common cancers in women but is highly treatable when detected early. Pure Health Clinic emphasizes regular screening, timely diagnosis, and a multidisciplinary approach to ensure the best outcomes for every individual."
+      },
+      {
+        "heading": "🔬 Diagnosis",
+        "content": "Early and accurate detection is critical. At Pure Health Clinic, we offer:  <br/> <br/> <ul> <li>Mammography and ultrasound imaging.</li> <li> MRI scans for high-risk or dense breast tissue.</li> <li> Biopsy—stereotactic or open—to confirm tumor pathology.</li> <li>Biopsy procedures (needle/core/excisional) for diagnosis.</li> <li> Hormone receptor and HER2 testing for personalized treatment planning.</li><li> Genetic testing (BRCA1/2) where applicable</li> </ul><p>Our diagnostic process is swift, sensitive, and supports a stress-free experience.</p>"
+      },
+      {
+      "heading": "💊 Treatment Options",
+      "content": "<p>At Pure Health Clinic, every treatment plan is uniquely designed based on cancer type, stage, and patient preferences:</p><ul><li>Surgery: Lumpectomy or mastectomy based on clinical need.</li><li>Chemotherapy and targeted biologics.</li><li>Radiation therapy post-surgery or as a primary treatment.</li><li>Hormone therapy for hormone receptor-positive cancers.</li><li>Breast reconstruction options for physical and emotional recovery.</li></ul><p>We aim to treat the disease while supporting the whole person.</p>"
+    },
+    {
+        "heading": " 👩‍⚕️ Doctors Who Take Care",
+        "content": "<ul><li>Radiologist: <b> Dr. K. Patel</b> </li> <li>Plastic Surgeon: : <b> Dr. Devansh Joshi </b> </li><li>Oncologist: <b> Dr. Sneha Verma </b> </li> <li>Counselor: <b> Dr. Chitra Balakrishnan </b> </li></ul> <p> and our doctors multidisciplinary team works closely to ensure integrated, compassionate care through every phase of treatment and recovery.</p>"
+      },
+      {
+        "heading": "🏥 Care at Our Clinic",
+        "content": "<p>At Pure Health Clinic, breast cancer care includes:</p><ul><li>Same-day diagnostic imaging and biopsy. </li><li>Private consultation and treatment planning rooms.</li> <li>On-site chemotherapy and supportive care units.</li> <li>Reconstructive surgery and physical therapy.</li><li>Long-term survivorship care and routine follow-ups. </li> </ul> <p> <b> <i>We stand with you—from your first screening to your final follow-up.</b> </i> </p> "
+      },
+       {
+        "heading": "Visual Highlights of Our Care",
+        "content": "<div style=\"display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; margin-top: 30px; gap: 30px;\"><div style=\"text-align: center;\"><img src=\"/images/memography.png\" alt=\"Neuro‑Imaging\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Mammography suite</em></p></div><div style=\"text-align: center;\"><img src=\"/images/theraphy.png\" alt=\"Rehab\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Chemotherapy unit </em></p></div><div style=\"text-align: center;\"><img src=\"/images/biopsy.png\" alt=\"Fami;y Counseling\" style=\"width: 270px; height: 200px; object-fit: cover; margin-bottom: 10px; border-radius: 8px;\" /><p style=\"margin: 0; font-weight: 500;\"><em>Biopsy procedures</em></p></div></div>"
+
+      
+      },
+     {
+  "heading": "🎥 Educational Video",
+  "content": "<div class='ratio ratio-16x9'><iframe src='https://www.youtube.com/embed/hgC7MDHIOU4' title='Breast Cancer Causes, Screening & Symptoms – Osmosis' allowfullscreen></iframe></div>"
+}
+    ]
+  }
+}
